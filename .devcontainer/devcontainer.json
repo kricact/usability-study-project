@@ -3,5 +3,16 @@
   "build": {
     "dockerfile": "../Dockerfile",
     "context": ".."
+  },
+  "features": {
+    "ghcr.io/devcontainers/features/java:1": {
+      "version": "none"
+    }
+  },
+  customizations: {
+    "jetbrains": {
+      // plugin - https://plugins.jetbrains.com/plugin/10080-rainbow-brackets
+      "plugins" : ["izhangzhihao.rainbow.brackets"],
+    }
   }
 }
