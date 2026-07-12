@@ -1,0 +1,7 @@
+{
+  "name": "Usability Study Example",
+  "build": {
+    "dockerfile": "../Dockerfile",
+    "context": ".."
+  }
+}
