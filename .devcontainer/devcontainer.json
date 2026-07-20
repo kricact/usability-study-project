@@ -9,7 +9,7 @@
       "version": "none"
     }
   },
-  customizations: {
+  "customizations": {
     "jetbrains": {
       // plugin - https://plugins.jetbrains.com/plugin/10080-rainbow-brackets
       "plugins" : ["izhangzhihao.rainbow.brackets"],
